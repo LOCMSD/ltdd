@@ -2,7 +2,6 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import React, { useRef, useState } from 'react';
 import { FlatList, Pressable, StyleSheet, View } from 'react-native';
-
 import { Img, T } from '../components/ui/core';
 import { ImageKey } from '../constants/images';
 import { useApp } from '../store/AppStore';
